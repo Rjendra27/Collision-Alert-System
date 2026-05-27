@@ -60,18 +60,6 @@ A real-time AI-powered Collision Alert System designed to enhance vehicle safety
 
 ---
 
-## 📷 Demo
-
-Add screenshots or demo video link here.
-
-Example:
-
-```bash
-Demo Video: [Add Google Drive / YouTube Link]
-```
-
----
-
 ## ⚙️ Installation
 
 ```bash
